@@ -1,90 +1,95 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="3" passed="2" failed="1" skipped="0">
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-10T20:51:58 IST" name="Selenium Assignment" finished-at="2026-02-10T20:52:10 IST" duration-ms="11861">
+  <suite started-at="2026-02-12T22:05:09 IST" name="Default suite" finished-at="2026-02-12T22:05:21 IST" duration-ms="11893">
     <groups>
     </groups>
-    <test started-at="2026-02-10T20:51:58 IST" name="Chrome Test" finished-at="2026-02-10T20:52:10 IST" duration-ms="11861">
-      <class name="tests.TestScenario3">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TestScenario3@63376bed]" started-at="2026-02-10T20:51:58 IST" name="setUp" finished-at="2026-02-10T20:52:06 IST" duration-ms="7435" status="PASS">
+    <test started-at="2026-02-12T22:05:09 IST" name="Default test" finished-at="2026-02-12T22:05:21 IST" duration-ms="11893">
+      <class name="tests.Scenario3_inputFormSubmitTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.Scenario3_inputFormSubmitTest@4b0d79fc]" started-at="2026-02-12T22:05:10 IST" name="setUp" finished-at="2026-02-12T22:05:19 IST" duration-ms="9026" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="validateAlert()[pri:0, instance:tests.TestScenario3@63376bed]" started-at="2026-02-10T20:52:06 IST" name="validateAlert" finished-at="2026-02-10T20:52:09 IST" duration-ms="3642" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- validateAlert -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TestScenario3@63376bed]" started-at="2026-02-10T20:52:09 IST" name="tearDown" finished-at="2026-02-10T20:52:10 IST" duration-ms="731" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- tests.TestScenario3 -->
-      <class name="tests.TestScenario2">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TestScenario2@3c77d488]" started-at="2026-02-10T20:51:58 IST" name="setUp" finished-at="2026-02-10T20:52:05 IST" duration-ms="6756" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setUp -->
-        <test-method signature="checkboxValidation()[pri:0, instance:tests.TestScenario2@3c77d488]" started-at="2026-02-10T20:52:05 IST" name="checkboxValidation" finished-at="2026-02-10T20:52:07 IST" duration-ms="2584" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- checkboxValidation -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TestScenario2@3c77d488]" started-at="2026-02-10T20:52:07 IST" name="tearDown" finished-at="2026-02-10T20:52:08 IST" duration-ms="821" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- tests.TestScenario2 -->
-      <class name="tests.TestScenario1">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TestScenario1@4efac082]" started-at="2026-02-10T20:51:58 IST" name="setUp" finished-at="2026-02-10T20:52:05 IST" duration-ms="6634" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setUp -->
-        <test-method signature="validatePageTitle()[pri:0, instance:tests.TestScenario1@4efac082]" started-at="2026-02-10T20:52:05 IST" name="validatePageTitle" finished-at="2026-02-10T20:52:06 IST" duration-ms="1337" status="FAIL">
-          <exception class="java.lang.AssertionError">
+        <test-method signature="validateInputFormSubmission()[pri:0, instance:tests.Scenario3_inputFormSubmitTest@4b0d79fc]" started-at="2026-02-12T22:05:19 IST" name="validateInputFormSubmission" finished-at="2026-02-12T22:05:21 IST" duration-ms="2008" status="FAIL">
+          <exception class="org.openqa.selenium.StaleElementReferenceException">
             <message>
-              <![CDATA[The following asserts failed:
-expected [Incorrect Title] but found [Selenium Grid Online | Run Selenium Test On Cloud]]]>
+              <![CDATA[stale element reference: stale element not found in the current frame
+  (Session info: chrome=144.0.7559.133)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.17.0', revision: 'e52b1be057*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f4ad5fcc0f4c55b4c667256823c2fb2a, clickElement {id=f.72485D6F7E4E49896745248B16269A57.d.C92509A442454B6EF3817629D9FB3FAA.e.3897}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.133, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: C:\Users\SHUBHA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53115}, goog:processID: 35424, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53115/devtoo..., se:cdpVersion: 144.0.7559.133, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f4ad5fcc0f4c55b4c667256823c2fb2a)] -> xpath: //button[text()='Submit']]
+Session ID: f4ad5fcc0f4c55b4c667256823c2fb2a]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: The following asserts failed:
-expected [Incorrect Title] but found [Selenium Grid Online | Run Selenium Test On Cloud]
-at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
-at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
-at tests.TestScenario1.validatePageTitle(TestScenario1.java:24)
+              <![CDATA[org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=144.0.7559.133)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.17.0', revision: 'e52b1be057*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f4ad5fcc0f4c55b4c667256823c2fb2a, clickElement {id=f.72485D6F7E4E49896745248B16269A57.d.C92509A442454B6EF3817629D9FB3FAA.e.3897}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.133, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: C:\Users\SHUBHA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53115}, goog:processID: 35424, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53115/devtoo..., se:cdpVersion: 144.0.7559.133, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f4ad5fcc0f4c55b4c667256823c2fb2a)] -> xpath: //button[text()='Submit']]
+Session ID: f4ad5fcc0f4c55b4c667256823c2fb2a
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at tests.Scenario3_inputFormSubmitTest.validateInputFormSubmission(Scenario3_inputFormSubmitTest.java:16)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
 at java.base/java.lang.reflect.Method.invoke(Method.java:568)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
-at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
-at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
 at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
 at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
 at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
 at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
 at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
 at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
-at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
-at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
-at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
-at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
-at java.base/java.lang.Thread.run(Thread.java:840)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
+          </exception> <!-- org.openqa.selenium.StaleElementReferenceException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- validatePageTitle -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TestScenario1@4efac082]" started-at="2026-02-10T20:52:06 IST" name="tearDown" finished-at="2026-02-10T20:52:08 IST" duration-ms="1473" status="PASS">
+        </test-method> <!-- validateInputFormSubmission -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.Scenario3_inputFormSubmitTest@4b0d79fc]" started-at="2026-02-12T22:05:21 IST" name="tearDown" finished-at="2026-02-12T22:05:21 IST" duration-ms="750" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- tests.TestScenario1 -->
-    </test> <!-- Chrome Test -->
-  </suite> <!-- Selenium Assignment -->
+      </class> <!-- tests.Scenario3_inputFormSubmitTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>

@@ -13,6 +13,9 @@ value="https://www.testmuai.com/selenium-playground"/>
 <class name="tests.TestScenario1"/>
 <class name="tests.TestScenario2"/>
 <class name="tests.TestScenario3"/>
+<class name="tests.Scenario1_simpleFormTest"/>
+<class name="tests.Scenario2_sliderTest"/>
+<class name="tests.Scenario3_inputFormSubmitTest"/>
 </classes>
 </test>
 
